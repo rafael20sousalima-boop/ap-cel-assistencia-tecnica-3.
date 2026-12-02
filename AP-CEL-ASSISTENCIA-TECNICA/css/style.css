@@ -458,3 +458,45 @@ html, body {
     scroll-behavior: smooth;
     overflow-y: auto;
 }
+
+
+/* FAIXA DE DESTAQUES EM MOVIMENTO */
+.faixa-destaques {
+    width: 100%;
+    overflow: hidden;
+    background: transparent;
+    padding: 15px 0;
+    white-space: nowrap;
+}
+
+.faixa-conteudo {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: passar-faixa 30s linear infinite;
+}
+
+.faixa-conteudo span {
+    color: #16834b;
+    font-size: 14px;
+    font-weight: 800;
+    margin-right: 45px;
+    letter-spacing: 1px;
+}
+
+@keyframes passar-faixa {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Movimento reduzido para quem prefere */
+@media (prefers-reduced-motion: reduce) {
+    .faixa-conteudo {
+        animation: none;
+    }
+}
