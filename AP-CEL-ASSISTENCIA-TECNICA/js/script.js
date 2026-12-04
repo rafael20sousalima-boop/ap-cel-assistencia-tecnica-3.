@@ -69,7 +69,7 @@ if (form)
     const tipoConserto = document.getElementById("tipoConserto").value;
 
     // Mensagem personalizada
-    const mensagem = `👋 Olá, AP Cel!
+    const mensagem = `👋 Olá, APCELL
 
 📋 SOLICITAÇÃO DE ORÇAMENTO
 
