@@ -97,3 +97,37 @@ ${defeito}
 
     window.open(url, "_blank");
   });
+
+
+const popup = document.getElementById("popup");
+
+// Aparece após 3 segundos
+window.addEventListener("load", () => {
+
+    const fechadoAte = localStorage.getItem("popupFechado");
+
+    if (!fechadoAte || Date.now() > Number(fechadoAte)) {
+
+        setTimeout(() => {
+            popup.style.display = "flex";
+        }, 3000);
+
+    }
+
+});
+
+// Fechar o pop-up
+function fecharPopup() {
+
+    popup.style.display = "none";
+
+    // Não mostrar novamente por 3 dias
+    const tresDias = 3 * 24 * 60 * 60 * 1000;
+
+    localStorage.setItem(
+        "popupFechado",
+        Date.now() + tresDias
+    );
+
+}
+

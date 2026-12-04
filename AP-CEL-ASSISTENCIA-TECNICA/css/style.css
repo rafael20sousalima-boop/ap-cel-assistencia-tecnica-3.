@@ -500,3 +500,98 @@ html, body {
         animation: none;
     }
 }
+
+
+
+/* =================================
+   POP-UP APCEL
+================================= */
+
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+.popup-container {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    background: #111d18;
+    border-radius: 15px;
+    overflow: hidden;
+    animation: popupEntrada 0.4s ease;
+}
+
+.popup-conteudo {
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.popup-fechar {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.popup-etiqueta {
+    color: #45dd79;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.popup-conteudo h2 {
+    color: white;
+    font-size: 27px;
+    margin: 20px 0 10px;
+}
+
+.popup-conteudo h3 {
+    color: #45dd79;
+    font-size: 23px;
+}
+
+.popup-conteudo p {
+    color: white;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+.popup-botao {
+    display: block;
+    background: #24b85c;
+    color: white;
+    padding: 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.popup-botao:hover {
+    background: #159447;
+    transform: scale(1.03);
+}
+
+@keyframes popupEntrada {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
